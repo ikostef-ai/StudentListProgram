@@ -17,7 +17,7 @@ public class StudentList {
         // TODO code application logic here
         // define and print 3 student information name, sid using array
         
-        Student[] list = new Student[2];
+        Student[] list = new Student[3];
         
         Student s1 = new Student();
         s1.setName("peter");
@@ -27,14 +27,14 @@ public class StudentList {
         s1.setName("john");
         s1.setSid(2);
         
-        //Student s3 = new Student();
-        //s1.setName("khan");
-        // s1.setSid(3);
+        Student s3 = new Student();
+        s1.setName("khan");
+        s1.setSid(3);
         
         
-        // list[0]=s1;
-        // list[1]=s2;
-        // list[2]=s3;
+        list[0]=s1;
+        list[1]=s2;
+        list[2]=s3;
         
         for(int i=0;i<list.length;i++) 
         {
