@@ -12,7 +12,7 @@ public class Student {
     
     private String name;
     private int sid;
-    
+    private int year;
 
     /**
      * @return the name
@@ -40,6 +40,20 @@ public class Student {
      */
     public void setSid(int sid) {
         this.sid = sid;
+    }
+
+    /**
+     * @return the year
+     */
+    public int getYear() {
+        return year;
+    }
+
+    /**
+     * @param year the year to set
+     */
+    public void setYear(int year) {
+        this.year = year;
     }
 
     /**
